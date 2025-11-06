@@ -40,7 +40,7 @@ const Products = () => {
   const [tableData, setTableData] = useState([]);
   const [productView, setProductView] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(null);
-  const [search, setSearch] = useState("");
+  // const [search, setSearch] = useState("");
   const [filterList, setFilterList] = useState([]);
 
   useEffect(() => {
