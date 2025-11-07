@@ -109,7 +109,9 @@ const Products = () => {
         >
           <Typography>Product List</Typography>
 
-          <Button variant="contained">Add</Button>
+          <Button variant="contained" onClick={() => navigate("/admin/products/add")}>
+            Add
+          </Button>
         </Box>
         <Box>
           <TextField
@@ -205,7 +207,9 @@ const Products = () => {
               ))
             ) : (
               <TableRow>
-                <TableCell colSpan={5} align="center">No Matching product found</TableCell>
+                <TableCell colSpan={5} align="center">
+                  No Matching product found
+                </TableCell>
               </TableRow>
             )}
           </TableBody>
